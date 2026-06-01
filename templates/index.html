@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,44 +6,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
-        body{
-            font-family: Arial, Helvetica, sans-serif;
-            margin: 0;
-            padding: 0;
-
-        }
-        .container{
-            width: 400px;
-            padding: 20px;
-            border-radius: 8px;
-            margin: 50px auto;
-            box-shadow: 0 0 8px;
-
-        }
-        .student{
-            margin-left: 30px;
-        }
-        form{
-            display: flex;
-            flex-direction: column;
-
-        }
-        label{
-            font-size: medium;
-        }
-        button{
-             height: 40px;
-             width: 100px; 
-             border-radius:8px;
-             margin: 0 auto;
-             background-color: rgb(4, 135, 179);
-             color: white;
-        }
-        
-    </style>
+   <link rel="stylesheet" href="{% static 'styles/style.css' %}">
 </head>
-
 
 <body>
     <div class="container">
